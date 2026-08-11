@@ -156,4 +156,3 @@ Dates use the format `yyyy-MM-dd` (for example `2026-09-01`). You can also type
 ---
 
 *Submitted for the CodeAlpha Java Programming Internship.*
->>>>>>> 07bb74f (Initial commit: Hotel Reservation System)
